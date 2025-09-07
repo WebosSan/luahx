@@ -1,0 +1,15 @@
+--class-path src
+--resource test.lua
+--dce no
+--main luahx.test.Test
+--hl bin/main.hl
+--cmd hl bin/main.hl
+
+--next
+
+--resource test.lua
+--class-path src
+--dce no
+--main luahx.test.Test
+--js bin/main.js
+--cmd node bin/main.js
